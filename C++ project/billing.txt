@@ -1,0 +1,46 @@
+
+Bill ID: 205
+Customer Name: Rishikesh Hiwrale.
+Product Name: Laptop
+Quantity: 1
+Price: 15000
+Total Amount: 15000
+0==========================================0
+
+Bill ID: 206
+Customer Name: Sainath Kadam.
+Product Name: Keyboard
+Quantity: 1
+Price: 2000
+Total Amount: 2000
+0==========================================0
+
+Bill ID: 207
+Customer Name: Atharv Surse.
+Product Name: Mouse.
+Quantity: 2
+Price: 1200
+Total Amount: 2400
+0==========================================0
+
+Bill ID: 208
+Customer Name: Atharv surse
+Product Name: batata vada
+Quantity: 3
+Price: 45
+Total Amount: 135
+0==========================================0
+Bill ID: 108
+Customer Name: Shraddha Hiwrale.
+Product Name: RAM
+Quantity: 4
+Price: 1200
+Total Amount: 4800
+0==========================================0
+Bill ID: 109
+Customer Name: Rishi
+Product Name: pc
+Quantity: 1
+Price: 26000
+Total Amount: 26000
+0==========================================0
